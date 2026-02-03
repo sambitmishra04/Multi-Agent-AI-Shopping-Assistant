@@ -1,0 +1,46 @@
+# ── Python ────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+*.pyo
+
+# ── Environment & Secrets ──────────────────────────────────────
+.env
+*.env.local
+
+# ── Caches & Data ─────────────────────────────────────────────
+data/
+.cache/
+*.json.cache
+faiss_index/
+
+# ── Tooling ───────────────────────────────────────────────────
+.venv/
+venv/
+env/
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# ── Commit history generation (internal tooling) ───────────────
+scripts/
+_git_setup/
+*.sh
+make_history.py
+gen_commits.py
+commit_history*.py
+commit_history*.txt
+
+# ── Streamlit ─────────────────────────────────────────────────
+.streamlit/secrets.toml
+
+# ── Logs ──────────────────────────────────────────────────────
+*.log
+logs/
