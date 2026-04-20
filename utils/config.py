@@ -15,9 +15,9 @@ class Config:
     GOOGLE_API_KEY: str = os.getenv("GOOGLE_API_KEY", "")
 
     # LLM
-    GEMINI_MODEL: str = os.getenv("GEMINI_MODEL", "gemini-1.5-flash")
+    GEMINI_MODEL: str = os.getenv("GEMINI_MODEL", "gemini-2.5-flash")
     GEMINI_EMBEDDING_MODEL: str = os.getenv(
-        "GEMINI_EMBEDDING_MODEL", "models/embedding-001"
+        "GEMINI_EMBEDDING_MODEL", "models/gemini-embedding-001"
     )
 
     # Tavily

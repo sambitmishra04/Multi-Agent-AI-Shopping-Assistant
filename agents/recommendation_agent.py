@@ -1,6 +1,7 @@
 """Recommendation Agent — scores products and generates final recommendation."""
 
 from typing import List, Tuple
+import time
 import google.generativeai as genai
 
 from schemas.product import Product

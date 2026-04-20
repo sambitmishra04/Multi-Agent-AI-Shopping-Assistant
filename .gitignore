@@ -29,15 +29,6 @@ env/
 *.swo
 .DS_Store
 
-# ── Commit history generation (internal tooling) ───────────────
-scripts/
-_git_setup/
-*.sh
-make_history.py
-gen_commits.py
-commit_history*.py
-commit_history*.txt
-
 # ── Streamlit ─────────────────────────────────────────────────
 .streamlit/secrets.toml
 

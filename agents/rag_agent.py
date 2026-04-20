@@ -126,7 +126,13 @@ def get_rag_agent() -> RAGAgent:
 
 
 def run_rag(products: List[Product], query: str) -> List[Product]:
-    """Index products and return query-relevant subset."""
+    """Index products and return query-relevant subset.
+    
+    Skips FAISS embedding for small product sets (< 8) to save API calls.
+    """
+    if len(products) < 8:
+        logger.info(f"RAG: only {len(products)} products — skipping embedding, returning as-is")
+        return products
     agent = get_rag_agent()
     agent.index(products)
     return agent.retrieve(query, k=min(len(products), 8))
